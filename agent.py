@@ -8,6 +8,8 @@ import docs
 import mission
 import tools
 
+# todo upload a file to validate
+
 MAX_STEPS = 12
 STEADY = 0.2  # 0 gives nearly the same answer every time, 1 gives more variety
 
